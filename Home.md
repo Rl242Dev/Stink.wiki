@@ -1,6 +1,5 @@
-----
+# Welcome To Stink
 
-----
 Since Stink has a lot of functions, here's a summary of all you need to know, starting with NoRecoil.
 
 NoRecoil:
