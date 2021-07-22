@@ -1,52 +1,62 @@
-Welcome To Stink, Since there's a lot of functionality, i'm gonna explain everything.
-Let's Start with the NoRecoil.
+Since Stink has a lot of functions, here's a summary of all you need to know, starting with NoRecoil.
+
+NoRecoil:
 
 ------------------------------
 
-NoRecoil:
-1. First, Go to the file NoRecoil.ahk in Stink Application, Open it with the notepad.
+1. Open NoRecoil.ahk in a program like Notepad++. Windows' Notepad is good, but Notepad++ is better suited for this job.
 
 <a href="https://ibb.co/hfSdPZz"><img src="https://i.ibb.co/L53gLJ7/Screen-Dir-NR.png" alt="Screen-Dir-NR" border="0"></a>
 
-2.Second, Edit the number next to "Sleep", If you have a big sensitivity rise the number, if you have a little sensitivity lower the number.
+2. Edit the number next to "Sleep" according to your sensitivity. Higher sensitivities require larger numbers. Lower sensitivities require lower numbers.
 
 <a href="https://ibb.co/5xmxqSy"><img src="https://i.ibb.co/mFkFQ2w/Screen-Sleep.png" alt="Screen-Sleep" border="0"></a><br /><a target='_blank' href='https://usefulwebtool.com/fr/clavier-mathematique'>symbole logique</a><br />
 
-3.Third, Play your game, if your getting banned it's not my fault, you used a Cheat.
+3. You're ready to play the game. If you get banned, don't complain, you're using a hack anyways and you're fully aware of that.
+
 
 ---------------------------
 
-Now that we have Set up the NoRecoil, Let's do the Shortcuts.py
-Let's Go.
-Everything should be explained in the File but in case.
+Now that NoRecoil is done, it's time to set ShortCuts up. The file should be explanation enough, but here's a tutorial in case you're confused or don't 
+know what to do.
 
 --------------------------
 
 ShortCuts:
 
-1. First, Go to the file ShortCuts.py in Stink Application, Open it with the notepad.
+1. Open ShortCuts.py in a program like Notepad++. Windows Notepad works, but Notepad++ is more reliable, as mentioned before.
 
 <a href="https://ibb.co/djtcNqY"><img src="https://i.ibb.co/Ntr30PB/Screen-Dir-Short-Cuts.png" alt="Screen-Dir-Short-Cuts" border="0"></a>
 
-2.Second,Edit the name of your ShortCut
+2. Edit 'YouChoose' to set the name of your ShortCut eg('COD').
 
 <a href="https://ibb.co/PhYQ7Gb"><img src="https://i.ibb.co/zR5JyVL/Screen-Name-Short-Cuts.png" alt="Screen-Name-Short-Cuts" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>my my picture</a><br />
 
-3.Third, Edit the Location of your file exemple 'C:\\Desktop\\VisualStudioCode.exe', allways put 2 Backwards Slash [Ctrl + Alt + 8]
+3.Type the directory the .exe is in (eg: C:\\Program Files\\Call Of Duty Modern Warfare\\codmw.exe). Allways put 2 Backwards Slash [Ctrl + Alt + 8]
 
 <a href="https://ibb.co/JjXT7G7"><img src="https://i.ibb.co/fdmWpyp/Screen-Dir-Your-Short-Cuts.png" alt="Screen-Dir-Your-Short-Cuts" border="0"></a>
 
-
-4.Fourth, There's an List which you can edit and set you ShortCuts in case if you don't remember them.
+4.There's a list of shortcuts in case you forget them, so do put it to good use!
 
 <a href="https://ibb.co/S6Cw86f"><img src="https://i.ibb.co/mRW5wRN/Screen-List-Short-Cuts.png" alt="Screen-List-Short-Cuts" border="0"></a>
 
-5.Fifth, Everything should work, if you have any issue(s), send me a message at rl242dev@gmail.com with a screenshot of your problem.
 
 ------------------------------------
+Everything should be up and running from here on out.
+Got issues or bugs to report? 
+Send a message to rl242dev(at)gmail.com with a detailed report of what you're experiencing.
+-----------------------------------
 
-Current Version 0.2
-Last Uptade 22/07/2021
+Current Version 0.3
+Last Uptade 23/07/2021
+
+Credit : 
+
+Home Page: prplskelly
+Developping: Rl242Dev
+NoRecoil: LePlusBeau
+
+
 
 
 
