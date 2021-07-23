@@ -61,8 +61,11 @@ English
 Credit : 
 
 Home Page: prplskelly
+
 Developping: Rl242Dev
+
 NoRecoil: LePlusBeau
+
 Logo: ThatDanishGuy
 
 
