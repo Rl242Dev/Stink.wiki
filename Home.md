@@ -1,5 +1,7 @@
 # Welcome To Stink
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cXKGQwb/Logo-Stink-V1.png" alt="Logo-Stink-V1" border="0"></a><br /><a target='_blank' href='https://fr.imgbb.com/'>partage photo ligne</a><br />
+
 Since Stink has a lot of functions, here's a summary of all you need to know, starting with NoRecoil.
 
 NoRecoil:
@@ -57,6 +59,7 @@ Credit :
 Home Page: prplskelly
 Developping: Rl242Dev
 NoRecoil: LePlusBeau
+Logo: ThatDanishGuy
 
 
 
